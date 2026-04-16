@@ -1,0 +1,9 @@
+{
+  "name": "openmc-gamma",
+  "version-string": "0.1.0",
+  "description": "OpenMC gamma-spectrum-only build",
+  "dependencies": [
+    "hdf5",
+    "xtensor"
+  ]
+}
